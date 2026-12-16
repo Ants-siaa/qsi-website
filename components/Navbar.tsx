@@ -128,7 +128,7 @@ export default function Navbar() {
             </Link>
 
             <Link
-  href="/documents/QSI-Investment-Prospectus.pdf"
+  href="/documents/QSi_Investor_Teaser_v2.0.pdf"
   target="_blank"
   rel="noopener noreferrer"
   onClick={closeMenu}
